@@ -1,6 +1,6 @@
 :root {
-  --green: #4B6B58;
-  --burgundy: #8B3A4A;
+  --primary: #8B3A4A;
+  --primary-dark: #6B2D3C;
   --bg: #FFFFFF;
   --bg-alt: #F8F6F4;
   --text: #1A1A1A;
@@ -23,17 +23,17 @@ body {
 }
 
 a {
-  color: var(--green);
+  color: var(--primary);
   text-decoration: none;
 }
 
 a:hover {
-  color: var(--burgundy);
+  color: var(--primary-dark);
 }
 
 /* Navigation */
 header {
-  background: var(--green);
+  background: var(--primary);
   color: white;
   position: sticky;
   top: 0;
@@ -69,13 +69,13 @@ nav {
 
 .nav-links a:hover,
 .nav-links a.active {
-  border-bottom: 2px solid var(--burgundy);
+  border-bottom: 2px solid white;
   padding-bottom: 2px;
 }
 
 .cta-btn {
-  background: var(--burgundy);
-  color: white;
+  background: white;
+  color: var(--primary);
   padding: 0.6rem 1.2rem;
   border-radius: 4px;
   font-weight: 600;
@@ -85,8 +85,8 @@ nav {
 }
 
 .cta-btn:hover {
-  background: #6B2D3C;
-  color: white;
+  background: #f0f0f0;
+  color: var(--primary-dark);
 }
 
 /* Layout */
@@ -118,7 +118,7 @@ nav {
 }
 
 .placeholder-box {
-  background: var(--green);
+  background: var(--primary);
   height: 280px;
   border-radius: 8px;
   display: flex;
@@ -139,7 +139,7 @@ nav {
 h2 {
   font-size: 2rem;
   margin-bottom: 1rem;
-  color: var(--green);
+  color: var(--primary);
 }
 
 h3 {
@@ -148,7 +148,7 @@ h3 {
 }
 
 .fee-bar {
-  background: var(--green);
+  background: var(--primary);
   color: white;
   padding: 2rem;
   text-align: center;
@@ -176,7 +176,7 @@ h3 {
 }
 
 .card h3 {
-  color: var(--green);
+  color: var(--primary);
 }
 
 /* Form */
@@ -226,7 +226,7 @@ textarea {
 }
 
 button[type="submit"] {
-  background: var(--burgundy);
+  background: var(--primary);
   color: white;
   border: none;
   padding: 0.85rem 2rem;
@@ -238,11 +238,11 @@ button[type="submit"] {
 }
 
 button[type="submit"]:hover {
-  background: #6B2D3C;
+  background: var(--primary-dark);
 }
 
 footer {
-  background: var(--green);
+  background: var(--primary);
   color: white;
   text-align: center;
   padding: 2rem;
