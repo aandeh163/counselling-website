@@ -74,8 +74,8 @@ nav {
 }
 
 .cta-btn {
-  background: white;
-  color: var(--primary);
+  background: var(--primary);
+  color: white;
   padding: 0.6rem 1.2rem;
   border-radius: 4px;
   font-weight: 600;
@@ -85,8 +85,8 @@ nav {
 }
 
 .cta-btn:hover {
-  background: #f0f0f0;
-  color: var(--primary-dark);
+  background: var(--primary-dark);
+  color: white;
 }
 
 /* Layout */
