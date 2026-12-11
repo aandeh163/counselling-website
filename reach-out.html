@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reach out | Andrew Alcock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Andrew Alcock</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="therapy.html">Therapy</a></li>
+        <li><a href="details.html">Details</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="reach-out.html" class="active">Reach out</a></li>
+      </ul>
+      <a href="reach-out.html" class="cta-btn">Reach out</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Reach out</h1>
+      <p>Request a session. I’ll get back to you by email.</p>
+
+      <form action="https://formspree.io/f/placeholder" method="POST" style="margin-top: 2rem;">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred format</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="format" value="online"> Online</label>
+            <label><input type="checkbox" name="format" value="in-person"> In-person</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="concern">Main concern / aim / need</label>
+          <textarea id="concern" name="concern" placeholder="Short description"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="time">Preferred contact time</label>
+          <input type="text" id="time" name="time" placeholder="e.g. Weekday mornings"></input>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message"></textarea>
+        </div>
+
+        <button type="submit">Send request</button>
+      </form>
+
+      <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #555;">
+        Form currently points to a placeholder. We’ll connect it to your email (Alcock.andrew@gmail.com) in the next step.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Andrew Alcock | Level 2 Registered Counsellor & Psychotherapist</p>
+  </footer>
+</body>
+</html>
